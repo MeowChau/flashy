@@ -2,6 +2,9 @@
 
 A new Flutter project.
 
+## Download
+https://github.com/MeowChau/flashy/releases/download/v1.0.0/app-release.apk
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
